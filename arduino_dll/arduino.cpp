@@ -3,7 +3,7 @@
 #include <thread>
 #include <chrono>
 #include <vector>
-#include "hidapi/include/hidapi.h"
+#include "hidapi.h"
 
 #ifdef _WIN32
 #define EXPORT extern "C" __declspec(dllexport)

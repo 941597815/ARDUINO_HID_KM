@@ -13,7 +13,9 @@ import os
 import time
 
 # ------------------ DLL 加载 ------------------
-_dll = ctypes.CDLL(os.path.join(os.path.dirname(__file__), "./arduino.dll"))
+_dll = ctypes.CDLL(
+    os.path.join(os.path.dirname(__file__), "./arduino_dll/x64/Release/arduino.dll")
+)
 
 # ------------------ 原型声明 ------------------
 _dll.HID_Open.argtypes = [ctypes.c_ushort, ctypes.c_ushort]

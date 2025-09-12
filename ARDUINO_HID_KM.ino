@@ -150,7 +150,7 @@ void setup() {
   RawHID.begin(hidReport, sizeof(hidReport));
   Keyboard.begin();
   Mouse.begin();
-  executeOnConnect();
+  // executeOnConnect();
 }
 
 void loop() {

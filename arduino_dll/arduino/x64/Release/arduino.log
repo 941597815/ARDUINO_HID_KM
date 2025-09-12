@@ -1,7 +1,7 @@
 ﻿  arduino.cpp
-    正在创建库 C:\Users\ovo\source\repos\arduino\x64\Release\arduino.lib 和对象 C:\Users\ovo\source\repos\arduino\x64\Release\arduino.exp
+    正在创建库 F:\Work\arduino\ARDUINO_HID_KM\arduino_dll\x64\Release\arduino.lib 和对象 F:\Work\arduino\ARDUINO_HID_KM\arduino_dll\x64\Release\arduino.exp
   正在生成代码
-  Previous IPDB not found, fall back to full compilation.
+  Previous IPDB and IOBJ mismatch, fall back to full compilation.
   All 48 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
   已完成代码的生成
-  arduino.vcxproj -> C:\Users\ovo\source\repos\arduino\x64\Release\arduino.dll
+  arduino.vcxproj -> F:\Work\arduino\ARDUINO_HID_KM\arduino_dll\x64\Release\arduino.dll
