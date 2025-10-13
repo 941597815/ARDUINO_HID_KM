@@ -1,7 +1,8 @@
 ﻿  arduino.cpp
     正在创建库 F:\Work\arduino\ARDUINO_HID_KM\arduino_dll\x64\Release\arduino.lib 和对象 F:\Work\arduino\ARDUINO_HID_KM\arduino_dll\x64\Release\arduino.exp
   正在生成代码
-  Previous IPDB and IOBJ mismatch, fall back to full compilation.
-  All 48 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  2 of 69 functions ( 2.9%) were compiled, the rest were copied from previous compilation.
+    0 functions were new in current compilation
+    10 functions had inline decision re-evaluated but remain unchanged
   已完成代码的生成
   arduino.vcxproj -> F:\Work\arduino\ARDUINO_HID_KM\arduino_dll\x64\Release\arduino.dll
